@@ -50,6 +50,23 @@ sempre para o nível mais barato que resolve:
   reprovado.
 - **Git é do dono do repositório.** Não faça commit, push nem crie branch.
 
+- **A etapa de análise não se automatiza.** É o julgamento que se vende;
+  automatizá-la destrói o produto. Só a coleta deve virar máquina.
+- **Nenhum gráfico usa biblioteca.** Barra, linha do tempo e comparativo são
+  HTML+CSS; mapa é SVG. Chart.js/Recharts precisam executar antes da impressão
+  e o timing quebra no Chrome headless — você só descobre olhando o PDF pronto.
+- **O `template/` é copiado para a pasta do cliente, nunca editado de lá.** A
+  ordem das seções é fixa e segue o `CATALOGO.md`; seção sem dado se apaga —
+  nunca entregar `{{placeholder}}`; a linha do cliente na tabela usa
+  `class="mark"`.
+- **Direção visual Painel** (aprovada em 23/08/2026): neutro frio, borda 1px por
+  bloco, IBM Plex Sans/Mono, teal como único acento. Vive em `template/tema.css`.
+- **`CATALOGO.md` e o checklist da skill são uma lista só, duas visões.** Os IDs
+  do catálogo apontam para
+  `relatorio-estrategico-cliente/references/checklist-analises.md` (skill global,
+  origem em `dev/.claude/skills/`). O checklist diz *como fazer*, o
+  catálogo diz *o que se vende* — mexer em um exige mexer no outro.
+
 ## Comandos
 
 ```bash
